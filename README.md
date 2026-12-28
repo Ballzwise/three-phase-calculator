@@ -1,29 +1,19 @@
-A C program for balanced three-phase power calculations.
-This is the software part of my project.
+#3-Phase power Calculator
 
-## Features
-- Finds real, reactive and apparent power
-- Finds line current from load power
-- Calculates capacitor bank size for power factor correction
-- Calculates transformer primary and secondary currents
+##What the program does
+The program was written in C in VS code, it a 3-Phase Calculator
+it calculates the different Powers, Current, Capacitor bank and a transformer primary and secondary currents
 
-## Formulas
-- S = √3 × V × I
-- P = S × power factor
-- Q = S × √(1 − power factor²)
+##How the program was made 
+I wrote some part of the code with the my knowledge of C and i used Claude AI for debugging and to add some extra features
 
-## How to run
-    gcc power.c -o power -lm
-    power.exe
+##How to run the Program
+Install GCC
+run gcc power.c -o power.exe -static -lm
+run power.exe
 
-## Example
-Input: 415 V, 10 A, power factor 0.8
+Demo link
+https://onlinegdb.com/UB-XFA0eS
 
-Output: P = 5.75 kW, Q = 4.31 kVAR, S = 7.19 kVA
-
-## Hardware
-Coming soon.
-
-## AI use
-The first version of the code was written by Claude(AI).
-I compiled it and fixed errors with its help.
+##AI disclosure
+like i said earlier i started writing like the initial display part also i studied the calculations irl to get a better idea so i wrote some stuffs on paper before writing the code
